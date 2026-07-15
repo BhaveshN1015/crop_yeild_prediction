@@ -1,0 +1,41 @@
+# --- Virtual environment ---
+# Never commit the venv itself -- it's large, platform-specific, and fully
+# reproducible from requirements.txt. Anyone cloning the repo creates their
+# own with `python -m venv ml`.
+ml/
+venv/
+.venv/
+
+# --- Python runtime/cache files ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.Python
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Secrets / environment variables ---
+# This project currently has no API keys or secrets, but excluding these
+# by default is a safe standing practice -- if a .env or secrets.toml is
+# ever added later (e.g. for a weather API key, a Future Enhancement),
+# it's already protected before it can accidentally be committed.
+.env
+.env.*
+.streamlit/secrets.toml
+
+# --- OS / editor clutter ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Logs ---
+*.log
+
+# NOTE: models/*.joblib and predictions.db are deliberately NOT excluded --
+# model files are committed so the deployed app has something to load, and
+# predictions.db is left as-is since this is a demo project (no need to
+# hide/reset the log).
