@@ -79,7 +79,6 @@ crop_yeild_prediction/
 └── README.md
 ```
 
-> **Note:** A FastAPI backend (`backend/`) and standalone HTML frontend (`frontend/`) also exist in this project's history as an alternate way to run predictions over a REST API. They still work, but the Streamlit app above is the primary, actively used interface -- simpler, with no separate server needed. See "Alternate: FastAPI + HTML" near the bottom if you want to use that path instead.
 
 ---
 
