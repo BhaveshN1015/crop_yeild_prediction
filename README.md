@@ -225,24 +225,6 @@ Every prediction made through the app is logged to a local SQLite database (`pre
 - **Visualization:** matplotlib, seaborn
 - **App:** Streamlit
 
----
-
-## 🔀 Alternate: FastAPI + HTML
-
-An earlier version of this project exposed predictions via a REST API instead of Streamlit. Still functional, kept for reference:
-
-```bash
-# Terminal 1 -- backend
-cd backend
-uvicorn main:app --reload
-# API: http://127.0.0.1:8000, docs: http://127.0.0.1:8000/docs
-
-# Terminal 2 -- frontend
-cd frontend
-python -m http.server 5500
-# Visit http://127.0.0.1:5500
-```
-
 **`POST /predict`** request/response example:
 ```json
 // Request
