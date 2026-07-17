@@ -26,4 +26,3 @@ pydantic==2.7.1
 
 # --- Optional but recommended for Phase 8/Future Enhancements ---
 shap==0.45.0
-predictions.db
