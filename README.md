@@ -4,8 +4,9 @@ An end-to-end machine learning application that predicts crop yield (tonnes/hect
 
 Built as a complete ML pipeline: raw data → cleaning → feature engineering → model training/evaluation → a simple Streamlit app for predictions.
 
----
 
+deployed at : https://cropyeildprediction-uua7gbagzplyx4fge95gyx.streamlit.app/
+---
 ## 📋 Overview
 
 | | |
